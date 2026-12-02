@@ -155,8 +155,9 @@ p { margin: 0 0 1em; color: var(--color-ink-soft); }
   min-height: 70vh;
   display: flex;
   align-items: center;
+  background: url('../assets/images/grid.jpg') center / 700px auto repeat;
 }
-.hero__bg {
+/*.hero__bg {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -165,6 +166,7 @@ p { margin: 0 0 1em; color: var(--color-ink-soft); }
   object-position: center;
   z-index: 0;
 }
+*/
 .hero__content {
   position: relative;
   z-index: 1;
